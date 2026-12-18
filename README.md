@@ -66,7 +66,7 @@ The dashboard provides a consolidated view of customer demographics, purchasing 
 
 **Dashboard Preview:**
 
-_Add your Power BI dashboard screenshot here._
+![Customer Shopping Behavior Dashboard](Customer-Dashboard.png)
 
 ### 6. Business Insights & Recommendations
 
